@@ -76,7 +76,7 @@ class MyApp extends StatelessWidget {
             // } else {
             //   return LoginPage();
             // }
-            return MainPage();
+            return SplashPage();
           },
         ),
       ),

@@ -130,10 +130,10 @@ class SettingsPage extends StatelessWidget {
 
   Future<void> _openEmailApp(BuildContext context)async{
     final Uri gmailUri = Uri.parse(
-    "mailto:support@myapp.com?subject=Help%20&%20Support&body=Hello,%20I%20need%20help%20with...",
-  );
+      "mailto:support@myapp.com?subject=Help%20&%20Support&body=Hello,%20I%20need%20help%20with...",
+    );
 
-  const String gmailPackage = "com.google.android.gm";
+    const String gmailPackage = "com.google.android.gm";
 
     if (await canLaunchUrl(gmailUri)) {
       await launchUrl(
@@ -143,11 +143,11 @@ class SettingsPage extends StatelessWidget {
           "android.intent.extra.PACKAGE_NAME": gmailPackage,
         }),
       );
-    }else {
+    } else {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Could not open email app'), backgroundColor: Colors.green)
+        SnackBar(content: Text('Cannot open Gmail'), backgroundColor: Colors.green),
       );
-      debugPrint("Could not open email app");
+      debugPrint("Gmail is not installed");
     }
   }
 }

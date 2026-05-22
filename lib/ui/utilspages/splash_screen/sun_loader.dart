@@ -51,7 +51,7 @@ class _SunLoaderState extends State<SunLoader>
               const Icon(
                 Icons.circle,
                 size: 80,
-                color: Colors.orange,
+                color: Colors.yellow,
               ),
             ],
           );
